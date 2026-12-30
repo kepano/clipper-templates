@@ -33,7 +33,7 @@
 		},
 		{
 			"name": "cast",
-			"value": "{{schema:actors[*].name|slice:0,5|wikilink|join}}",
+			"value": "{{schema:actor[*].name|slice:0,5|wikilink|join}}",
 			"type": "multitext"
 		},
 		{
